@@ -11,6 +11,8 @@ license: apache-2.0
 
 # LexRAG — Hybrid-Search Legal RAG
 
+**🔗 Live demo:** https://huggingface.co/spaces/RV302001/lexrag
+
 Retrieval-augmented Q&A over real Indian court judgments
 ([opennyaiorg/InJudgements_dataset](https://huggingface.co/datasets/opennyaiorg/InJudgements_dataset),
 Apache-2.0). Answers are grounded in retrieved judgments and cite their sources;
